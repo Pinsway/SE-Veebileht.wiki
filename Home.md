@@ -1,3 +1,4 @@
-Tere tulemast meie veebilehe wikile!
+## Tere tulemast meie veebilehe wikile!
+* 13.11.23 - Suurem muudatus veebilehe tekstile, CSS-i koodis väärtuste muutmine ja veebilehe loogilisemaks muutmine
 
-Siin võiks mingisuguseid toredaid infokilde olla. :)
+Siia lisame kõik oma tehtud muudatused veebilehega
