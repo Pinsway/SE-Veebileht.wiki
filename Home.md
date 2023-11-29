@@ -3,4 +3,6 @@
 
 * 13.11.23 - Suurem muudatus veebilehe tekstile, CSS-i koodis väärtuste muutmine ja veebilehe loogilisemaks muutmine (leht3.html-i jäi sisse väike viga navigatsiooniribale, järgmise commitiga parandan ära) - Ruud
 
+* 17.11.23 - Kirjutasin natukene koomiksite ajaloost teksti. - Askar
+
 Siia lisame kõik oma tehtud muudatused veebilehega
