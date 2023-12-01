@@ -1,4 +1,3 @@
-# Slideshow lisamine
 Lisa ome lehele script:
 ```
 <script src="javascript/slideshow.js"></script>
