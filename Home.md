@@ -21,4 +21,6 @@ Lehe eesmärk on lugejatele tutvustada väljamõeldud tegelast **Batman**.
 
 * 17.11.23 - Kirjutasin natukene koomiksite ajaloost teksti. - Askar
 
+* 03.12.23 - Täiendasin lõplikult videomängude alamlehe ja lisasin sinna pildid - Ruud
+
 Siia lisame kõik oma tehtud muudatused veebilehega
